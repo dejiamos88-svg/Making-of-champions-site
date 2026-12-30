@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Athlete portrait placeholder">
+  <defs>
+    <linearGradient id="mocPortrait" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2B8456"/>
+      <stop offset="100%" stop-color="#171717"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#mocPortrait)"/>
+  <circle cx="400" cy="360" r="110" fill="#FFFFFF" fill-opacity="0.14"/>
+  <path d="M220 760 C220 600, 580 600, 580 760" fill="#FFFFFF" fill-opacity="0.14"/>
+  <text x="400" y="850" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="2">ATHLETE PHOTO PLACEHOLDER</text>
+  <text x="400" y="886" fill="#EECD54" font-family="sans-serif" font-size="16" text-anchor="middle" letter-spacing="1">REPLACE VIA MEDIA LIBRARY</text>
+</svg>

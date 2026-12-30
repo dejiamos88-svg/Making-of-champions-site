@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 15" width="21" height="15" role="img" aria-label="Nigeria flag">
+  <rect width="21" height="15" rx="2" fill="#FFFFFF"/>
+  <rect width="7" height="15" rx="1" fill="#008751"/>
+  <rect x="14" width="7" height="15" rx="1" fill="#008751"/>
+  <rect x="0.5" y="0.5" width="20" height="14" rx="1.5" fill="none" stroke="#D1D5DB" stroke-width="0.6"/>
+</svg>

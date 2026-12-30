@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Making of Champions — Building Nigeria's Next Generation of Champions</title>
+	<meta name="description" content="Making of Champions (MoC) is a leading Nigerian sports talent development, management, and media organization dedicated to elevating athletics across Nigeria and Africa." />
+	<link rel="icon" type="image/png" href="./assets/images/moc-logo.png" />
+	<link rel="stylesheet" href="./style.css" />
+	<script src="./script.js" defer></script>
+</head>
+<body>
+	<!-- Sticky Header -->
+	<header class="moc-site-header">
+		<div class="moc-site-header__inner">
+			<a class="moc-site-header__brand" href="./index.html" aria-label="Making of Champions Home">
+				<img class="moc-site-header__logo" src="./assets/images/moc-logo.png" alt="Making of Champions" width="64" height="60" />
+			</a>
+
+			<div class="moc-site-header__nav-wrap">
+				<nav aria-label="Primary navigation">
+					<ul class="moc-nav-list">
+						<li class="moc-nav-item">
+							<a class="moc-nav-link is-active" href="./index.html" aria-current="page">Home</a>
+						</li>
+						<li class="moc-nav-item has-dropdown">
+							<a class="moc-nav-link" href="#about">
+								About Us
+								<span class="moc-nav-chevron" aria-hidden="true">
+									<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 4.25L6 8l3.75-3.75"/></svg>
+								</span>
+							</a>
+							<ul class="moc-dropdown">
+								<li><a href="#about">Our Vision</a></li>
+								<li><a href="#impact">Impact &amp; Achievements</a></li>
+								<li><a href="#partners">Partners &amp; Sponsors</a></li>
+							</ul>
+						</li>
+						<li class="moc-nav-item has-dropdown">
+							<a class="moc-nav-link" href="#programmes">
+								Our Programmes
+								<span class="moc-nav-chevron" aria-hidden="true">
+									<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 4.25L6 8l3.75-3.75"/></svg>
+								</span>
+							</a>
+							<ul class="moc-dropdown">
+								<li><a href="#programmes">MoC Athletics Academy</a></li>
+								<li><a href="#programmes">MoC Grand Prix &amp; Relays</a></li>
+								<li><a href="#programmes">Athlete Management &amp; Film</a></li>
+							</ul>
+						</li>
+						<li class="moc-nav-item has-dropdown">
+							<a class="moc-nav-link" href="#athletes">
+								Athletes
+								<span class="moc-nav-chevron" aria-hidden="true">
+									<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 4.25L6 8l3.75-3.75"/></svg>
+								</span>
+							</a>
+							<ul class="moc-dropdown">
+								<li><a href="#athletes">Athlete Spotlight</a></li>
+								<li><a href="./get-involved.html">Support an Athlete</a></li>
+							</ul>
+						</li>
+						<li class="moc-nav-item has-dropdown">
+							<a class="moc-nav-link" href="#news">
+								News &amp; Media
+								<span class="moc-nav-chevron" aria-hidden="true">
+									<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 4.25L6 8l3.75-3.75"/></svg>
+								</span>
+							</a>
+							<ul class="moc-dropdown">
+								<li><a href="#latest-stories">Latest Stories</a></li>
+								<li><a href="#news">Latest News</a></li>
+								<li><a href="#events">Upcoming Events</a></li>
+							</ul>
+						</li>
+						<li class="moc-nav-item">
+							<a class="moc-nav-link" href="#footer">Contact</a>
+						</li>
+					</ul>
+				</nav>
+
+				<a class="moc-header-cta" href="./get-involved.html">GET INVOLVED</a>
+
+				<button type="button" class="moc-menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="moc-mobile-drawer">
+					<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+				</button>
+			</div>
+		</div>
+	</header>
+
+	<!-- Mobile Navigation Drawer -->
+	<div id="moc-mobile-drawer" class="moc-mobile-drawer" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+		<div class="moc-mobile-drawer__top">
+			<span class="moc-mobile-drawer__brand">Making of Champions</span>
+			<button type="button" class="moc-mobile-drawer__close" aria-label="Close menu">
+				<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+			</button>
+		</div>
+
+		<ul class="moc-mobile-nav">
+			<li class="moc-mobile-nav__item">
+				<div class="moc-mobile-nav__row">
+					<a class="moc-mobile-nav__link" href="./index.html">Home</a>
+				</div>
+			</li>
+			<li class="moc-mobile-nav__item">
+				<div class="moc-mobile-nav__row">
+					<a class="moc-mobile-nav__link" href="#about">About Us</a>
+					<button type="button" class="moc-mobile-nav__toggle" aria-label="Toggle About Us submenu" aria-expanded="false">
+						<svg viewBox="0 0 12 12" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.25 4.25L6 8l3.75-3.75"/></svg>
+					</button>
+				</div>
+				<ul class="moc-mobile-subnav">
+					<li><a href="#about">Our Vision</a></li>
+					<li><a href="#impact">Impact &amp; Achievements</a></li>
+					<li><a href="#partners">Partners &amp; Sponsors</a></li>
+				</ul>
+			</li>
+			<li class="moc-mobile-nav__item">
+				<div class="moc-mobile-nav__row">
+					<a class="moc-mobile-nav__link" href="#programmes">Our Programmes</a>
+					<button type="button" class="moc-mobile-nav__toggle" aria-label="Toggle Our Programmes submenu" aria-expanded="false">
+						<svg viewBox="0 0 12 12" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.25 4.25L6 8l3.75-3.75"/></svg>
+					</button>
+				</div>
+				<ul class="moc-mobile-subnav">
+					<li><a href="#programmes">MoC Athletics Academy</a></li>
+					<li><a href="#programmes">MoC Grand Prix &amp; Relays</a></li>
+					<li><a href="#programmes">Athlete Management &amp; Film</a></li>
+				</ul>
+			</li>
+			<li class="moc-mobile-nav__item">
+				<div class="moc-mobile-nav__row">
+					<a class="moc-mobile-nav__link" href="#athletes">Athletes</a>
+					<button type="button" class="moc-mobile-nav__toggle" aria-label="Toggle Athletes submenu" aria-expanded="false">
+						<svg viewBox="0 0 12 12" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.25 4.25L6 8l3.75-3.75"/></svg>
+					</button>
+				</div>
+				<ul class="moc-mobile-subnav">
+					<li><a href="#athletes">Athlete Spotlight</a></li>
+					<li><a href="./get-involved.html">Support an Athlete</a></li>
+				</ul>
+			</li>
+			<li class="moc-mobile-nav__item">
+				<div class="moc-mobile-nav__row">
+					<a class="moc-mobile-nav__link" href="#news">News &amp; Media</a>
+					<button type="button" class="moc-mobile-nav__toggle" aria-label="Toggle News & Media submenu" aria-expanded="false">
+						<svg viewBox="0 0 12 12" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.25 4.25L6 8l3.75-3.75"/></svg>
+					</button>
+				</div>
+				<ul class="moc-mobile-subnav">
+					<li><a href="#latest-stories">Latest Stories</a></li>
+					<li><a href="#news">Latest News</a></li>
+					<li><a href="#events">Upcoming Events</a></li>
+				</ul>
+			</li>
+			<li class="moc-mobile-nav__item">
+				<div class="moc-mobile-nav__row">
+					<a class="moc-mobile-nav__link" href="#footer">Contact</a>
+				</div>
+			</li>
+		</ul>
+
+		<a class="moc-mobile-drawer__cta" href="./get-involved.html">GET INVOLVED</a>
+	</div>
+
+	<main>
+		<!-- 1. Hero Image Slider -->
+		<section class="moc-hero-slider" aria-label="Featured highlights">
+			<div class="moc-hero-slider__viewport">
+				<div class="moc-hero-slider__track">
+					<div class="moc-hero-slide is-active-slide" aria-hidden="false">
+						<img class="moc-hero-slide__bg" src="./assets/images/hero-slide-1.jpg" alt="Elite African sprinters exploding out of starting blocks on an athletics track" />
+						<span class="moc-hero-slide__gradient" aria-hidden="true"></span>
+						<div class="moc-hero-slide__inner">
+							<div class="moc-hero-headline-wrap">
+								<h1 class="moc-hero-headline">BUILDING NIGERIA'S NEXT GENERATION OF CHAMPIONS.</h1>
+								<div class="moc-hero-cta">
+									<a class="moc-hero-cta__btn" href="#about">DISCOVER OUR MISSION</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="moc-hero-slide" aria-hidden="true">
+						<img class="moc-hero-slide__bg" src="./assets/images/hero-slide-2.jpg" alt="Competitive sprinters mid-stride in a championship 100m race" loading="lazy" />
+						<span class="moc-hero-slide__gradient" aria-hidden="true"></span>
+						<div class="moc-hero-slide__inner">
+							<div class="moc-hero-headline-wrap">
+								<h2 class="moc-hero-headline">THE FUTURE OF AFRICAN ATHLETICS STARTS HERE.</h2>
+								<div class="moc-hero-cta">
+									<a class="moc-hero-cta__btn" href="#programmes">EXPLORE OUR PROGRAMMES</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="moc-hero-slide" aria-hidden="true">
+						<img class="moc-hero-slide__bg" src="./assets/images/hero-slide-3.jpg" alt="Triumphant African track athlete celebrating on an international stadium track" loading="lazy" />
+						<span class="moc-hero-slide__gradient" aria-hidden="true"></span>
+						<div class="moc-hero-slide__inner">
+							<div class="moc-hero-headline-wrap">
+								<h2 class="moc-hero-headline">FROM POTENTIAL TO THE WORLD STAGE.</h2>
+								<div class="moc-hero-cta">
+									<a class="moc-hero-cta__btn" href="#athletes">MEET OUR ATHLETES</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="moc-hero-slider__controls" aria-label="Slide navigation">
+				<div class="moc-hero-slider__nav">
+					<button type="button" class="moc-hero-slider__arrow moc-hero-slider__arrow--prev" aria-label="Previous slide">
+						<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+					</button>
+					<span class="moc-hero-slider__counter" aria-live="polite"><span class="moc-hero-slider__current">1</span>/3</span>
+					<button type="button" class="moc-hero-slider__arrow moc-hero-slider__arrow--next" aria-label="Next slide">
+						<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+					</button>
+				</div>
+			</div>
+		</section>
+
+		<!-- 2. About Us (Centered Editorial) -->
+		<section id="about" class="moc-about-editorial">
+			<div class="moc-about-editorial__inner">
+				<div class="moc-about-editorial__mark">
+					<img src="./assets/images/moc-logo.png" alt="Making of Champions" width="44" height="44" />
+				</div>
+				<p class="moc-about-editorial__eyebrow">OUR VISION</p>
+				<div class="moc-about-editorial__rule" aria-hidden="true"></div>
+				<h2 class="moc-about-editorial__headline">WELCOME TO<br />MAKING OF CHAMPIONS</h2>
+
+				<div class="moc-about-editorial__photo-wrap">
+					<img src="./assets/images/coach-deji-favour-ekpekpe-bambo-akani.jpg" alt="Coach Deji, Favour Ekpekpe and Bambo Akani" loading="lazy" decoding="async" />
+				</div>
+
+				<p class="moc-about-editorial__lead">Making of Champions (MoC) is a leading Nigerian sports talent development, management, and media organization dedicated to elevating the profile and performance of athletics across Nigeria and Africa.</p>
+
+				<p class="moc-about-editorial__body">Through elite coaching, sustainable competition pathways, and world-class sports storytelling, we empower the next generation of African athletes—whether you are an aspiring champion, coach, partner, or fan—to achieve more than you ever thought possible.</p>
+
+				<p class="moc-about-editorial__links">Want to become part of the MoC community? Explore our programmes or discover how you can get involved today.</p>
+
+				<div class="moc-about-editorial__cta-wrap">
+					<a class="moc-about-editorial__cta-btn" href="./get-involved.html">
+						Learn more about Making of Champions
+						<img class="moc-cta-chevron" src="./assets/icons/chevron-fallback.svg" alt="" aria-hidden="true" />
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- 3. Latest Stories (4-Column Grid / Mobile Touch Carousel) -->
+		<section id="latest-stories" class="moc-latest-stories">
+			<div class="moc-latest-stories__inner">
+				<div class="moc-latest-stories__header">
+					<h2 class="moc-latest-stories__heading">Latest stories</h2>
+					<a class="moc-latest-stories__see-all" href="#news">See all stories <span class="moc-see-all-arrow" aria-hidden="true">→</span></a>
+				</div>
+
+				<div id="moc-stories-grid" class="moc-stories-grid" role="region" aria-label="Latest stories"></div>
+			</div>
+		</section>
+
+		<!-- 4. Athlete Spotlight (Horizontal Drag Carousel) -->
+		<section id="athletes" class="moc-athletes-section">
+			<div class="moc-athletes-section__header-wrap">
+				<div class="moc-athletes-section__header">
+					<div class="moc-athletes-section__title-group">
+						<h2 class="moc-athletes-section__heading">Athlete Spotlight</h2>
+						<a class="moc-athletes-see-all" href="./get-involved.html">SEE ALL</a>
+					</div>
+
+					<div class="moc-athletes-nav" aria-label="Athlete spotlight carousel controls">
+						<button type="button" class="moc-athletes-nav__btn moc-athletes-nav__btn--prev" aria-label="Scroll athletes left" disabled>
+							<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+						</button>
+						<button type="button" class="moc-athletes-nav__btn moc-athletes-nav__btn--next" aria-label="Scroll athletes right">
+							<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+						</button>
+					</div>
+				</div>
+			</div>
+
+			<div class="moc-athletes-carousel">
+				<div id="moc-athletes-track" class="moc-athletes-track" tabindex="0" role="region" aria-label="Featured athletes carousel"></div>
+			</div>
+		</section>
+
+		<!-- 5. Our Programmes (Airy 3-Column Editorial) -->
+		<section id="programmes" class="moc-programmes-section">
+			<div class="moc-programmes-section__inner">
+				<div class="moc-programmes-section__header">
+					<h2 class="moc-programmes-section__heading">Our programmes</h2>
+				</div>
+
+				<div id="moc-programmes-grid" class="moc-programmes-editorial-grid"></div>
+			</div>
+		</section>
+
+		<!-- 6. Impact & Achievements (Executive Dark Green / 2x2 Mobile) -->
+		<section id="impact" class="moc-impact-exec">
+			<div class="moc-impact-exec__inner">
+				<div class="moc-impact-exec__header">
+					<h2 class="moc-impact-exec__headline">ELEVATING NIGERIAN<br />ATHLETICS ON THE GLOBAL STAGE.</h2>
+					<p class="moc-impact-exec__subtitle">Measurable progress from grassroots discovery to international podiums.</p>
+				</div>
+
+				<div id="moc-impact-grid" class="moc-impact-exec__grid"></div>
+			</div>
+		</section>
+
+		<!-- 7. Latest News (Clean Editorial Horizontal Carousel) -->
+		<section id="news" class="moc-latest-news">
+			<div class="moc-latest-news__header-wrap">
+				<div class="moc-latest-news__header">
+					<div class="moc-latest-news__title-group">
+						<h2 class="moc-latest-news__heading">Latest news</h2>
+						<a class="moc-latest-news__see-all" href="#latest-stories">SEE ALL</a>
+					</div>
+
+					<div class="moc-news-carousel__nav" aria-label="Latest news carousel controls">
+						<button type="button" class="moc-news-carousel__btn moc-news-carousel__btn--prev" aria-label="Scroll news left" disabled>
+							<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+						</button>
+						<button type="button" class="moc-news-carousel__btn moc-news-carousel__btn--next" aria-label="Scroll news right">
+							<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+						</button>
+					</div>
+				</div>
+			</div>
+
+			<div class="moc-news-carousel">
+				<div id="moc-news-track" class="moc-news-carousel__track" tabindex="0" role="region" aria-label="Latest news carousel"></div>
+			</div>
+		</section>
+
+		<!-- 8. Upcoming Events (Full-Bleed Deep Forest Green Carousel) -->
+		<section id="events" class="moc-events-section">
+			<div class="moc-events-section__header-wrap">
+				<div class="moc-events-section__header">
+					<h2 class="moc-events-section__heading">Upcoming events</h2>
+
+					<div class="moc-events-nav" aria-label="Upcoming events carousel controls">
+						<button type="button" class="moc-events-nav__btn moc-events-nav__btn--prev" aria-label="Scroll events left" disabled>
+							<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+						</button>
+						<button type="button" class="moc-events-nav__btn moc-events-nav__btn--next" aria-label="Scroll events right">
+							<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+						</button>
+					</div>
+				</div>
+			</div>
+
+			<div class="moc-events-carousel">
+				<div id="moc-events-track" class="moc-events-track" tabindex="0" role="region" aria-label="Upcoming events carousel"></div>
+			</div>
+
+			<div class="moc-events-section__footer">
+				<a class="moc-events-see-more" href="./get-involved.html">See more events <span class="moc-events-see-more__arrow" aria-hidden="true">→</span></a>
+			</div>
+		</section>
+
+		<!-- 9. Partners & Sponsors (Centered Borderless Category Rows) -->
+		<section id="partners" class="moc-partners-clean">
+			<div class="moc-partners-clean__inner">
+				<div id="moc-partners-rows" class="moc-partners-clean__rows"></div>
+			</div>
+		</section>
+	</main>
+
+	<!-- 10. Minimalist Borderless Deep Forest Green Footer -->
+	<footer id="footer" class="moc-footer-minimal">
+		<div class="moc-footer-minimal__inner">
+			<nav class="moc-footer-minimal__nav" aria-label="Footer navigation">
+				<a class="moc-footer-minimal__link" href="#footer">Terms of Use</a>
+				<a class="moc-footer-minimal__link" href="#footer">Cookies</a>
+				<a class="moc-footer-minimal__link" href="#footer">Privacy Centre</a>
+				<a class="moc-footer-minimal__link" href="./get-involved.html">Contact Us</a>
+				<a class="moc-footer-minimal__link" href="#news">Media Centre</a>
+			</nav>
+
+			<div class="moc-footer-minimal__bottom">
+				<p class="moc-footer-minimal__copy">Copyright 2026 Making of Champions</p>
+
+				<div class="moc-footer-minimal__socials" aria-label="Social media links">
+					<a class="moc-footer-minimal__social" href="https://www.facebook.com/makingofchamps/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+						<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z"/></svg>
+					</a>
+					<a class="moc-footer-minimal__social" href="https://www.instagram.com/makingofchamps/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+						<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+					</a>
+					<a class="moc-footer-minimal__social" href="https://www.linkedin.com/makingofchamps/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+						<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6.9 8.5H3.6V20h3.3V8.5zM5.2 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zM20.4 13.4c0-3.1-1.7-5.1-4.4-5.1-2 0-3 1.1-3.5 1.9V8.5H9.3V20h3.3v-6.1c0-1.6.3-3.1 2.2-3.1 1.9 0 2 1.8 2 3.2V20h3.6v-6.6z"/></svg>
+					</a>
+					<a class="moc-footer-minimal__social" href="https://www.tiktok.com/makingofchamps/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+						<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M19.3 6.8a4.7 4.7 0 0 1-3.5-1.6 4.7 4.7 0 0 1-1.2-3.2h-3.1v13.2a2.7 2.7 0 1 1-1.9-2.6V9.4a5.8 5.8 0 1 0 5 5.8V8.5a7.7 7.7 0 0 0 4.7 1.6V6.8z"/></svg>
+					</a>
+					<a class="moc-footer-minimal__social" href="https://www.x.com/makingofchamps/" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+						<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M18.3 3H21l-6 6.9L22 21h-5.5l-4.3-5.6L7.3 21H4.6l6.4-7.3L4.2 3h5.6l3.9 5.1L18.3 3zm-1 16.2h1.5L9.1 4.7H7.5l9.8 14.5z"/></svg>
+					</a>
+					<a class="moc-footer-minimal__social" href="https://www.youtube.com/makingofchamps/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+						<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M22.5 7.4a2.8 2.8 0 0 0-2-2C18.7 5 12 5 12 5s-6.7 0-8.5.4a2.8 2.8 0 0 0-2 2A29.7 29.7 0 0 0 1 12a29.7 29.7 0 0 0 .5 4.6 2.8 2.8 0 0 0 2 2c1.8.4 8.5.4 8.5.4s6.7 0 8.5-.4a2.8 2.8 0 0 0 2-2c.3-1.5.5-3.1.5-4.6 0-1.5-.2-3.1-.5-4.6zM9.8 15V9l5.5 3-5.5 3z"/></svg>
+					</a>
+				</div>
+			</div>
+		</div>
+	</footer>
+</body>
+</html>
