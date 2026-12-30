@@ -1,0 +1,79 @@
+<!-- wp:template-part {"slug":"header","tagName":"header","area":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"moc-single-article","backgroundColor":"base","layout":{"type":"constrained"}} -->
+<main class="wp-block-group moc-single-article has-base-background-color has-background">
+	<!-- wp:group {"className":"moc-article-header","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|40"}}},"layout":{"type":"constrained","contentSize":"52rem"}} -->
+	<div class="wp-block-group moc-article-header" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--40)">
+		<!-- wp:paragraph {"className":"moc-back-link","fontSize":"x-small"} -->
+		<p class="moc-back-link has-x-small-font-size"><a href="/#news">← BACK TO ALL NEWS</a></p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:group {"className":"moc-article-meta","layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
+		<div class="wp-block-group moc-article-meta">
+			<!-- wp:post-terms {"term":"category","className":"moc-story-category"} /-->
+			<!-- wp:post-date {"textColor":"muted","fontSize":"small"} /-->
+			<!-- wp:post-author-name {"isLink":false,"textColor":"muted","fontSize":"small","className":"moc-article-author"} /-->
+		</div>
+		<!-- /wp:group -->
+
+		<!-- wp:post-title {"level":1,"fontSize":"display","className":"moc-article-title"} /-->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"align":"wide","className":"moc-article-hero-wrap","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} -->
+	<div class="wp-block-group alignwide moc-article-hero-wrap" style="margin-bottom:var(--wp--preset--spacing--50)">
+		<!-- wp:post-featured-image {"className":"moc-article-featured-image"} /-->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:post-content {"className":"moc-article-content","layout":{"type":"constrained","contentSize":"46rem"}} /-->
+
+	<!-- wp:group {"className":"moc-article-nav-wrap","style":{"spacing":{"margin":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"},"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"layout":{"type":"constrained","contentSize":"46rem"}} -->
+	<div class="wp-block-group moc-article-nav-wrap" style="margin-top:var(--wp--preset--spacing--60);margin-bottom:var(--wp--preset--spacing--60);padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)">
+		<!-- wp:group {"className":"moc-article-nav","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
+		<div class="wp-block-group moc-article-nav">
+			<!-- wp:post-navigation-link {"type":"previous","label":"Previous Article","showTitle":true,"arrow":"arrow"} /-->
+			<!-- wp:post-navigation-link {"type":"next","label":"Next Article","showTitle":true,"arrow":"arrow"} /-->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"align":"full","className":"moc-section moc-related-stories","backgroundColor":"surface","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group alignfull moc-section moc-related-stories has-surface-background-color has-background">
+		<!-- wp:group {"align":"wide","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+		<div class="wp-block-group alignwide">
+			<!-- wp:heading {"level":2} -->
+			<h2 class="wp-block-heading">RELATED STORIES</h2>
+			<!-- /wp:heading -->
+
+			<!-- wp:buttons -->
+			<div class="wp-block-buttons">
+				<!-- wp:button {"className":"is-style-outline moc-see-all-btn"} -->
+				<div class="wp-block-button is-style-outline moc-see-all-btn"><a class="wp-block-button__link wp-element-button" href="/#news">ALL NEWS</a></div>
+				<!-- /wp:button -->
+			</div>
+			<!-- /wp:buttons -->
+		</div>
+		<!-- /wp:group -->
+
+		<!-- wp:query {"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false},"align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->
+		<div class="wp-block-query alignwide" style="margin-top:var(--wp--preset--spacing--40)">
+			<!-- wp:post-template {"className":"moc-related-stories-template","layout":{"type":"grid","columnCount":3}} -->
+				<!-- wp:group {"className":"moc-news-slide"} -->
+				<div class="wp-block-group moc-news-slide">
+					<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","className":"moc-news-slide__media"} /-->
+					<!-- wp:post-terms {"term":"category","className":"moc-news-slide__category"} /-->
+					<!-- wp:post-title {"isLink":true,"level":3,"fontSize":"large","className":"moc-news-slide__title"} /-->
+					<!-- wp:post-date {"textColor":"muted","fontSize":"x-small","className":"moc-news-slide__date"} /-->
+				</div>
+				<!-- /wp:group -->
+			<!-- /wp:post-template -->
+		</div>
+		<!-- /wp:query -->
+	</div>
+	<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","area":"footer"} /-->

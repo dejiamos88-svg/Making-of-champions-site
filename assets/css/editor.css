@@ -1,0 +1,58 @@
+/**
+ * Making of Champions — Block Editor Overrides
+ *
+ * main.css is also loaded in the editor via add_editor_style().
+ * Keep this file strictly for Gutenberg-editor-specific adjustments.
+ */
+
+.editor-styles-wrapper .wp-block-button__link {
+	cursor: pointer;
+}
+
+/* Clear visual framing for editing Hero Slider slides in Gutenberg */
+.moc-hero-slider-editor {
+	border: 2px dashed var(--wp--preset--color--secondary);
+	padding: var(--wp--preset--spacing--30);
+	background-color: var(--wp--preset--color--surface);
+}
+
+.moc-hero-slider-editor__bar {
+	font-family: var(--wp--preset--font-family--body);
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--primary);
+	margin-bottom: var(--wp--preset--spacing--30);
+}
+
+.moc-hero-slider-editor .block-editor-block-list__layout {
+	counter-reset: moc-slide;
+	display: flex;
+	flex-direction: column;
+	gap: var(--wp--preset--spacing--30);
+}
+
+.moc-hero-slider-editor .block-editor-block-list__layout > .wp-block-cover {
+	counter-increment: moc-slide;
+	min-height: 420px !important;
+	border-radius: 6px;
+	overflow: hidden;
+}
+
+.moc-hero-slider-editor .block-editor-block-list__layout > .wp-block-cover::before {
+	content: "Slide " counter(moc-slide);
+	position: absolute;
+	top: 12px;
+	left: 12px;
+	z-index: 20;
+	padding: 4px 10px;
+	border-radius: 4px;
+	background-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--contrast);
+	font-family: var(--wp--preset--font-family--body);
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
